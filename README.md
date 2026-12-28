@@ -4,7 +4,6 @@
 
 <p align="center">
   <a href="https://webbookstudio.com"><b>Website</b></a> &nbsp;·&nbsp;
-  <a href="https://www.freelancer.com/u/webbookstudio"><b>Hire us on Freelancer</b></a> &nbsp;·&nbsp;
   <a href="#selected-work"><b>Selected work</b></a>
 </p>
 
@@ -33,8 +32,6 @@ We are a Preferred Freelancer with 11+ years on Freelancer.com, working with sta
   <img src="assets/client-booking.png" width="49%" alt="Client Booking: appointments and income tracking for beauty professionals. React Native, Node.js.">
 </p>
 
-<p align="center"><a href="https://www.freelancer.com/u/webbookstudio">See the full portfolio on Freelancer</a></p>
-
 **More recent projects**
 
 - GIS road closure management platform with web and mobile apps (US)
@@ -59,7 +56,7 @@ We also work with OpenAI, Grok, AWS, Nginx, WebSockets, CI/CD, PayPal, Google Ma
 
 > Good communication, easy to work with.
 
-From client reviews on [our Freelancer profile](https://www.freelancer.com/u/webbookstudio).
+From client reviews on Freelancer.com.
 
 ## How we work
 
@@ -72,4 +69,4 @@ From client reviews on [our Freelancer profile](https://www.freelancer.com/u/web
 
 Tell us what you're building. We'll tell you honestly how we'd approach it, how long it will take and what it will cost.
 
-**[webbookstudio.com](https://webbookstudio.com)** &nbsp;·&nbsp; **[freelancer.com/u/webbookstudio](https://www.freelancer.com/u/webbookstudio)**
+**[webbookstudio.com](https://webbookstudio.com)**
