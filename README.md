@@ -11,7 +11,7 @@
 
 Webbook Studio is a web and mobile development company from Eastern Europe with a team of 30+. We handle frontend, backend, database, cloud, mobile and AI, so you work with one team that owns your product from idea to launch and beyond.
 
-We are a Preferred Freelancer with 11+ years on Freelancer.com, working with startups, agencies and large companies.
+With 18+ years of experience, we have delivered 500+ projects for startups, agencies and large companies.
 
 ## What we build
 
@@ -55,8 +55,6 @@ We also work with OpenAI, Grok, AWS, Nginx, WebSockets, CI/CD, PayPal, Google Ma
 > Amazing work as usual. Very responsive and professional.
 
 > Good communication, easy to work with.
-
-From client reviews on Freelancer.com.
 
 ## How we work
 
